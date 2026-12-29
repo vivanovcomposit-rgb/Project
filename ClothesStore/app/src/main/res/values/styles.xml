@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Стили виджетов, общие для светлой и тёмной темы (цвета берутся из values / values-night) -->
+<resources>
+    <style name="Widget.StyleShop.ActionBar" parent="Widget.Material3.ActionBar.Solid">
+        <item name="background">@color/action_bar</item>
+        <item name="elevation">@dimen/elevation_toolbar</item>
+    </style>
+
+    <style name="ThemeOverlay.StyleShop.ActionBar" parent="ThemeOverlay.Material3.Dark.ActionBar">
+        <item name="colorOnSurface">@color/on_action_bar</item>
+        <item name="colorControlNormal">@color/on_action_bar</item>
+        <item name="android:textColorPrimary">@color/on_action_bar</item>
+    </style>
+
+    <style name="TextAppearance.StyleShop.Title" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:textSize">@dimen/text_title</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TextAppearance.StyleShop.Price" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textSize">@dimen/text_price</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/price</item>
+    </style>
+
+    <style name="TextAppearance.StyleShop.PriceLarge" parent="TextAppearance.StyleShop.Price">
+        <item name="android:textSize">@dimen/text_price_large</item>
+    </style>
+
+    <style name="TextAppearance.StyleShop.Section" parent="TextAppearance.Material3.TitleSmall">
+        <item name="android:textColor">?attr/colorPrimary</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <!-- Карточка товара / заказа -->
+    <style name="Widget.StyleShop.Card" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardCornerRadius">@dimen/card_corner</item>
+        <item name="cardElevation">@dimen/card_elevation</item>
+        <item name="cardBackgroundColor">@color/surface</item>
+    </style>
+
+    <!-- Метка статуса заказа -->
+    <style name="Widget.StyleShop.StatusLabel" parent="">
+        <item name="android:background">@drawable/bg_status</item>
+        <item name="android:paddingStart">@dimen/spacing_s</item>
+        <item name="android:paddingEnd">@dimen/spacing_s</item>
+        <item name="android:paddingTop">@dimen/spacing_xxs</item>
+        <item name="android:paddingBottom">@dimen/spacing_xxs</item>
+        <item name="android:textColor">@color/status_text</item>
+        <item name="android:textSize">@dimen/text_caption</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="Widget.StyleShop.Button" parent="Widget.Material3.Button">
+        <item name="android:minHeight">@dimen/button_height</item>
+        <item name="cornerRadius">@dimen/button_corner</item>
+    </style>
+
+    <style name="Widget.StyleShop.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:minHeight">@dimen/button_height</item>
+        <item name="cornerRadius">@dimen/button_corner</item>
+    </style>
+
+</resources>

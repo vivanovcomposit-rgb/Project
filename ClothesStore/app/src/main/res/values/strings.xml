@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">StyleShop</string>
+
+    <!-- Навигация -->
+    <string name="nav_catalog">Главная</string>
+    <string name="nav_search">Поиск</string>
+    <string name="nav_cart">Корзина</string>
+    <string name="nav_profile">Профиль</string>
+
+    <!-- Заголовки экранов -->
+    <string name="title_register">Регистрация</string>
+    <string name="title_product">Товар</string>
+    <string name="title_product_add">Новый товар</string>
+    <string name="title_product_edit">Редактирование товара</string>
+    <string name="title_checkout">Оформление заказа</string>
+    <string name="title_my_orders">Мои заказы</string>
+    <string name="title_order">Заказ</string>
+    <string name="title_edit_profile">Редактирование профиля</string>
+    <string name="title_admin">Панель администратора</string>
+    <string name="tab_products">Товары</string>
+    <string name="tab_categories">Категории</string>
+    <string name="tab_orders">Заказы</string>
+
+    <!-- Авторизация и регистрация -->
+    <string name="login_subtitle">Интернет-магазин одежды</string>
+    <string name="login_admin_hint">Администратор: используйте пароль, заданный при сборке</string>
+    <string name="link_to_register">Нет аккаунта? Зарегистрироваться</string>
+    <string name="link_to_login">Уже есть аккаунт? Войти</string>
+    <string name="register_success">Регистрация успешна</string>
+    <string name="welcome_format">Добро пожаловать, %1$s!</string>
+    <string name="helper_login">Латинские буквы, цифры, «_» и «.»</string>
+    <string name="helper_password">Не менее 6 символов</string>
+
+    <!-- Подсказки полей -->
+    <string name="hint_login">Логин</string>
+    <string name="hint_password">Пароль</string>
+    <string name="hint_password_confirm">Повторите пароль</string>
+    <string name="hint_name">Имя</string>
+    <string name="hint_phone">Телефон</string>
+    <string name="hint_address">Адрес доставки</string>
+    <string name="hint_product_name">Название товара</string>
+    <string name="hint_brand">Бренд</string>
+    <string name="hint_price">Цена</string>
+    <string name="hint_description">Описание</string>
+    <string name="hint_category_name">Название категории</string>
+    <string name="hint_delivery_date">Дата доставки</string>
+    <string name="hint_delivery_time">Время</string>
+    <string name="hint_comment">Комментарий к заказу</string>
+    <string name="search_hint">Название, бренд, категория или цвет</string>
+
+    <!-- Подписи и разделы -->
+    <string name="label_category">Категория</string>
+    <string name="label_delivery">Доставка</string>
+    <string name="all_categories">Все категории</string>
+    <string name="section_description">Описание</string>
+    <string name="section_delivery">Доставка</string>
+    <string name="section_order_items">Состав заказа</string>
+    <string name="section_total">Итого</string>
+    <string name="section_theme">Тема оформления</string>
+    <string name="theme_system">Системная</string>
+    <string name="theme_light">Светлая</string>
+    <string name="theme_dark">Тёмная</string>
+    <string name="role_admin">Администратор</string>
+    <string name="role_client">Клиент</string>
+    <string name="not_specified">Не указан</string>
+    <string name="no_comment">—</string>
+    <string name="currency">₽</string>
+    <string name="default_quantity">1</string>
+
+    <!-- Действия -->
+    <string name="action_login">Войти</string>
+    <string name="action_register">Зарегистрироваться</string>
+    <string name="action_logout">Выйти</string>
+    <string name="action_save">Сохранить</string>
+    <string name="action_cancel">Отмена</string>
+    <string name="action_delete">Удалить</string>
+    <string name="action_edit">Изменить</string>
+    <string name="action_add">Добавить</string>
+    <string name="action_undo">Вернуть</string>
+    <string name="action_yes">Да</string>
+    <string name="action_no">Нет</string>
+    <string name="action_add_to_cart">В корзину</string>
+    <string name="action_checkout">Оформить</string>
+    <string name="action_place_order">Подтвердить заказ</string>
+    <string name="action_cancel_order">Отменить заказ</string>
+    <string name="action_go_catalog">Перейти в каталог</string>
+    <string name="action_edit_profile">Редактировать профиль</string>
+
+    <!-- Описания для доступности -->
+    <string name="cd_product_image">Изображение товара</string>
+    <string name="cd_increase">Увеличить количество</string>
+    <string name="cd_decrease">Уменьшить количество</string>
+
+    <!-- Цены и товары -->
+    <string name="price_format">%1$s ₽</string>
+    <string name="price_per_item_format">%1$s за шт.</string>
+    <string name="out_of_stock">Нет в наличии</string>
+    <string name="added_to_cart_format">«%1$s», размер %2$s (%3$d шт.) добавлен в корзину</string>
+    <string name="admin_product_title_format">%1$s %2$s</string>
+    <string name="admin_product_info_format">%1$s · %2$s · %3$s · остаток %4$d</string>
+    <string name="product_saved">Товар сохранён</string>
+    <string name="product_deleted">Товар удалён</string>
+    <string name="product_deleted_format">Товар «%1$s» удалён</string>
+    <string name="category_deleted_format">Категория «%1$s» удалена</string>
+    <string name="products_count_format">Товаров: %1$d</string>
+
+    <!-- Корзина и заказы -->
+    <string name="cart_empty">Корзина пуста</string>
+    <string name="cart_item_removed">«%1$s» удалён из корзины</string>
+    <string name="cart_total_format">%1$d шт. на %2$s</string>
+    <string name="checkout_line_format">%1$s (%2$s) × %3$d — %4$s</string>
+    <string name="total_format">Итого: %1$s</string>
+    <string name="order_number_format">Заказ №%1$d</string>
+    <string name="order_placed_format">Заказ №%1$d оформлен</string>
+    <string name="order_created_format">Оформлен %1$s</string>
+    <string name="order_customer_format">Покупатель: %1$s</string>
+    <string name="order_items_count_format">Товаров: %1$d шт.</string>
+    <string name="delivery_format">%1$s, %2$s</string>
+    <string name="qty_price_format">Размер %1$s · %2$d × %3$s</string>
+    <string name="status_new">Новый</string>
+    <string name="status_confirmed">Подтверждён</string>
+    <string name="status_shipped">Передан в доставку</string>
+    <string name="status_delivered">Доставлен</string>
+    <string name="status_cancelled">Отменён</string>
+    <string name="status_updated">Статус заказа обновлён</string>
+
+    <!-- Профиль -->
+    <string name="profile_login_format">Логин: %1$s</string>
+    <string name="profile_saved">Профиль сохранён</string>
+
+    <!-- Пустые списки -->
+    <string name="empty_products">Товаров пока нет</string>
+    <string name="empty_categories">Категорий пока нет</string>
+    <string name="empty_orders">Заказов пока нет</string>
+    <string name="empty_my_orders">Вы ещё ничего не заказывали</string>
+    <string name="search_empty_catalog">Каталог пуст</string>
+    <string name="search_nothing_found">Ничего не найдено</string>
+
+    <!-- Диалоги -->
+    <string name="dialog_delete_title">Удаление</string>
+    <string name="dialog_delete_product_message">Удалить товар «%1$s»? Все его размеры исчезнут из корзин покупателей.</string>
+    <string name="dialog_logout_message">Выйти из учётной записи?</string>
+    <string name="dialog_cancel_order_message">Отменить заказ? Вещи вернутся на склад.</string>
+    <string name="dialog_change_status">Изменить статус</string>
+    <string name="dialog_category_add">Новая категория</string>
+    <string name="dialog_category_edit">Переименовать категорию</string>
+
+    <!-- Ошибки -->
+    <string name="error_required">Заполните поле</string>
+    <string name="error_empty_login">Введите логин</string>
+    <string name="error_empty_password">Введите пароль</string>
+    <string name="error_wrong_credentials">Неверный логин или пароль</string>
+    <string name="error_login_format">Минимум %1$d символа: латиница, цифры, «_», «.»</string>
+    <string name="error_login_taken">Этот логин уже занят</string>
+    <string name="error_password_short">Пароль должен быть не короче %1$d символов</string>
+    <string name="error_password_mismatch">Пароли не совпадают</string>
+    <string name="error_phone">Введите корректный номер телефона</string>
+    <string name="error_price">Введите цену больше нуля</string>
+    <string name="error_stock_limit">Больше нет в наличии (доступно %1$d шт.)</string>
+    <string name="error_choose_date">Выберите дату</string>
+    <string name="error_choose_time">Выберите время</string>
+    <string name="error_time_range">Доставка с %1$d:00 до %2$d:00</string>
+    <string name="error_order_no_stock">Некоторых размеров уже нет в нужном количестве. Проверьте корзину.</string>
+    <string name="error_product_not_found">Товар не найден</string>
+    <string name="error_no_categories">Сначала добавьте категорию</string>
+    <string name="error_category_exists">Такая категория уже есть</string>
+    <string name="error_category_not_empty">Нельзя удалить категорию, в которой есть товары</string>
+    <string name="error_status_update">Не удалось изменить статус (недостаточно товара на складе)</string>
+    <string name="error_save">Не удалось сохранить данные</string>
+    <string name="error_delete">Не удалось удалить</string>
+    <string name="error_access_denied">Доступ только для администратора</string>
+
+    <!-- Одежда: пол, размеры, характеристики -->
+    <string name="tab_all">Все</string>
+    <string name="tab_women">Женское</string>
+    <string name="tab_men">Мужское</string>
+    <string name="tab_kids">Детское</string>
+    <string name="gender_women">Женское</string>
+    <string name="gender_men">Мужское</string>
+    <string name="gender_unisex">Унисекс</string>
+    <string name="gender_kids">Детское</string>
+    <string name="label_gender">Для кого</string>
+    <string name="hint_color">Цвет</string>
+    <string name="hint_material">Состав</string>
+    <string name="hint_sizes">Размеры и остатки</string>
+    <string name="helper_sizes">Формат: S=5, M=3, L=0 или 40=2, 41=4</string>
+    <string name="default_sizes">XS=0, S=0, M=0, L=0, XL=0</string>
+    <string name="section_size">Размер</string>
+    <string name="choose_size_hint">Выберите размер</string>
+    <string name="size_stock_format">Размер %1$s: в наличии %2$d шт.</string>
+    <string name="sizes_format">Размеры: %1$s</string>
+    <string name="brand_color_format">%1$s · %2$s</string>
+    <string name="category_gender_format">%1$s · %2$s</string>
+    <string name="cart_details_format">Размер %1$s · %2$s</string>
+    <string name="error_choose_size">Сначала выберите размер</string>
+    <string name="error_sizes">Укажите размеры в формате S=5, M=3 — без повторов, остаток ≥ 0</string>
+</resources>

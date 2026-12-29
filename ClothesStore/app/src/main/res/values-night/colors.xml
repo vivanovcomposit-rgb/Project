@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Палитра тёмной темы -->
+<resources>
+    <color name="primary">#FFB0CB</color>
+    <color name="on_primary">#5E1134</color>
+    <color name="primary_container">#7B2A4E</color>
+    <color name="on_primary_container">#FFD9E4</color>
+    <color name="secondary">#E6C08A</color>
+    <color name="on_secondary">#422C05</color>
+    <color name="secondary_container">#5C4218</color>
+    <color name="on_secondary_container">#FFDEA8</color>
+    <color name="background">#171214</color>
+    <color name="on_background">#ECE0E2</color>
+    <color name="surface">#211A1D</color>
+    <color name="on_surface">#ECE0E2</color>
+    <color name="surface_variant">#514347</color>
+    <color name="on_surface_variant">#D5C2C6</color>
+    <color name="outline">#9E8C90</color>
+    <color name="error">#FFB4AB</color>
+    <color name="on_error">#690005</color>
+
+    <color name="price">#FFB0CB</color>
+    <color name="stock_ok">#81C784</color>
+    <color name="stock_out">#EF9A9A</color>
+    <color name="image_background">#33282C</color>
+    <color name="divider">#1FFFFFFF</color>
+
+    <color name="status_new">#1565C0</color>
+    <color name="status_confirmed">#6A1B9A</color>
+    <color name="status_shipped">#E65100</color>
+    <color name="status_delivered">#1B5E20</color>
+    <color name="status_cancelled">#616161</color>
+    <color name="status_text">#FFFFFF</color>
+    <color name="action_bar">#211A1D</color>
+    <color name="on_action_bar">#E3E2E6</color>
+    <color name="hint_text">#D5C2C6</color>
+</resources>
